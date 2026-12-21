@@ -15,7 +15,7 @@ Tap your profile picture, open Backup and choose Export library. On the new iPho
 Your library and the backups on your iPhone are deleted with it. Choose a backup folder or export your library first.
 
 **What does Full Access add?**
-Unlimited books, Notebook entries, saved words and page scans, all 12 themes and room decorations, and more. You pay once, and there is no subscription. Everything you've already saved stays yours without it.
+Unlimited books, shelves, Notebook entries, saved words and page scans, all 12 themes and room decorations, and more. You pay once, and there is no subscription. Everything you've already saved stays yours without it.
 
 **I bought Full Access, but it isn't unlocked.**
 Open Settings in the app and tap Restore purchases. Use the same Apple Account you bought it with.
