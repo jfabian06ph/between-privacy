@@ -1,6 +1,6 @@
 # Privacy Policy for between.
 
-Last updated: December 20, 2026
+Last updated: January 1, 2027
 
 A personal reading app for iPhone, for your books, the passages and words you save, and your own notes.
 
@@ -35,6 +35,10 @@ On iPhones that support it, suggestions and reading help use Apple's on-device m
 ## Full Access
 
 Full Access is a one-time purchase, paid through Apple with your Apple Account. The app only learns that it was bought, and keeps that on your iPhone. It never sees your payment details.
+
+## Checking for updates
+
+Once a day, the app checks whether a newer version is out. It asks the App Store (or Google Play on Android) about the app, with only the app's ID and your store's country, and reads one small public file on this website that names the oldest version still supported. Nothing about you or your library is sent. Like any website, these can see your internet address. You can turn off the update card in Settings; the check for the oldest supported version always runs, so that an unsupported version can ask you to update.
 
 ## Backups and exported files
 
