@@ -42,7 +42,7 @@ Once a day, the app checks whether a newer version is out. It asks the App Store
 
 ## Backups and exported files
 
-The app keeps backups on your iPhone, and in a folder you choose if you want that. You can also export your library as a file. **These files aren't encrypted:** anyone who can open one can read your books, Notebook, Lexicon and what's in your secret drawer. An exported library also has your covers and the page photos you kept, but not the framed photo. A backup folder gets those photos only if you turn that on. If you choose a folder in a cloud service such as iCloud Drive, that service stores the copies.
+The app keeps backups on your iPhone, and in a folder you choose if you want that. You can also export your library as a file. **These files aren't encrypted:** anyone who can open one can read your books, Notebook, Lexicon, what's in your secret drawer, and your room and settings. An exported library also has your covers and the page photos you kept, but not the framed photo. A backup folder gets those photos too, unless you turn that off. If you choose a folder in a cloud service such as iCloud Drive, that service stores the copies.
 
 ## Deleting your information
 
